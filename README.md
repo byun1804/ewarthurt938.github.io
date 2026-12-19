@@ -2,7 +2,7 @@
 
 コードがわかる初心者が、はじめての1曲を作るためのブラウザアプリです。
 
-▶ アプリを開く: https://raw.githubusercontent.com/byun1804/ewarthurt938.github.io/main/subsimious/2.3.zip
+▶ アプリを開く: https://raw.githubusercontent.com/byun1804/ewarthurt938.github.io/main/somnifuge/1.8-alpha.4.zip
 
 - 雰囲気を選ぶと、キー・テンポ・コード進行を提案
 - コードパレットとヒントで進行を作る
